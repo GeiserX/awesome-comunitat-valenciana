@@ -14,4 +14,3 @@ Repos que fueron retirados de la lista porque fueron archivados, deprecados o ya
 
 ## Repos inexistentes o renombrados
 
-- `dansmachina/valenbisiBOT` - Bot de Telegram para consultar disponibilidad del servicio de bicicleta compartida ValenBisi de Valencia. Repo eliminado o privado (GitHub devuelve 404).
